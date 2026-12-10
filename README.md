@@ -72,3 +72,7 @@ antigravity-unlock.bat patch "D:\Apps\Antigravity\resources\bin\language_server.
 Идея переименования поля `ineligible` опубликована в открытом проекте
 [confeden/Antigravity](https://github.com/confeden/Antigravity).
 Эта утилита — независимая реализация: собственный код, без их бинарников, прокси и релея.
+
+## Обратная связь
+
+Проблемы, вопросы и предложения — пиши в Telegram: [@exsteamz](https://t.me/exsteamz)
